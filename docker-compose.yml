@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    image: soniccobubu/lab06-app:1.0
+    container_name: lab06-app
+    ports:
+      - "8080:3000"
+    environment:
+      - APP_VERSION=1.0.0
+    restart: always
